@@ -4,7 +4,7 @@ Ce document décrit ce que les étudiants et les enseignants font avec SPOT : co
 
 Il s'appuie sur la [collecte d'information](https://github.com/maximilianpw/spot/blob/8a3ce477f34f40deada5dd9e02487c794f0638ab/docs/projet/01-decouverte/collecte-information/synthese.md). Les règles et besoins viennent de cette collecte ; le détail des scénarios est une proposition de l'équipe, à valider en relecture.
 
-Les cas du responsable des salles et de l'accueil sont traités dans l'issue [#18](https://github.com/maximilianpw/spot/issues/18).
+Les cas du responsable des salles et de l'accueil ne sont pas traités dans ce document.
 
 ## Acteurs
 
@@ -53,11 +53,11 @@ Ce tableau résume les règles de la synthèse utiles aux cas ci-dessous ; la r�
 | Règle                  | Étudiant                                                                                                                        | Enseignant                                                                                                                      |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | Salles réservables     | Salles de projet                                                                                                                | Toutes ; l'amphithéâtre après validation                                                                                        |
-| Durée maximale         | 2 h                                                                                                                             | À confirmer avec le client ([#10](https://github.com/maximilianpw/spot/issues/10))                                              |
+| Durée maximale         | 2 h                                                                                                                             | À confirmer avec le client ([#70](https://github.com/maximilianpw/spot/issues/70))                                              |
 | Créneaux de cours      | Non réservables                                                                                                                 | Non réservables                                                                                                                 |
 | Chevauchement          | Interdit                                                                                                                        | Interdit                                                                                                                        |
 | Annulation             | Jusqu'au début du créneau                                                                                                       | Jusqu'au début du créneau                                                                                                       |
-| Réservation après 19 h | Connue de l'accueil avant 17 h ; demande faite après 17 h : à confirmer ([#10](https://github.com/maximilianpw/spot/issues/10)) | Connue de l'accueil avant 17 h ; demande faite après 17 h : à confirmer ([#10](https://github.com/maximilianpw/spot/issues/10)) |
+| Réservation après 19 h | Connue de l'accueil avant 17 h ; demande faite après 17 h : à confirmer ([#70](https://github.com/maximilianpw/spot/issues/70)) | Connue de l'accueil avant 17 h ; demande faite après 17 h : à confirmer ([#70](https://github.com/maximilianpw/spot/issues/70)) |
 
 ## Fiches des cas d'utilisation
 
@@ -104,7 +104,7 @@ Ce tableau résume les règles de la synthèse utiles aux cas ci-dessous ; la r�
 - 4b. La durée dépasse le maximum du rôle (2 h pour un étudiant) : SPOT refuse et rappelle la durée autorisée.
 - 4c. Le créneau recouvre un cours : SPOT refuse et propose de choisir un autre créneau.
 - 4d. Quelqu'un vient de réserver la salle sur ce créneau : SPOT refuse et renvoie l'acteur vers les salles libres (UC1).
-- 4e. L'enseignant demande l'amphithéâtre : SPOT enregistre une demande en attente et prévient l'acteur qu'elle doit être validée par le responsable des salles (voir [#18](https://github.com/maximilianpw/spot/issues/18)).
+- 4e. L'enseignant demande l'amphithéâtre : SPOT enregistre une demande en attente et prévient l'acteur qu'elle doit être validée par le responsable des salles.
 - À tout moment avant l'étape 3, l'acteur abandonne : rien n'est enregistré.
 
 ### UC3 : Consulter mes réservations
@@ -174,7 +174,7 @@ Les motifs de refus sont ceux des variantes 4a à 4d de UC2.
 
 ## Questions ouvertes
 
-Ces points restent à trancher avec le client. Les trois premiers font partie des questions de [#10](https://github.com/maximilianpw/spot/issues/10) ; les suivants sont des questions de l'équipe, proposées pour [#10](https://github.com/maximilianpw/spot/issues/10). Les fiches seront mises à jour quand les réponses seront connues.
+Ces points restent à trancher avec le client. Les trois premiers font partie des questions de [#70](https://github.com/maximilianpw/spot/issues/70) ; les suivants sont des questions de l'équipe, proposées pour [#70](https://github.com/maximilianpw/spot/issues/70). Les fiches seront mises à jour quand les réponses seront connues.
 
 - Durée maximale d'une réservation pour un enseignant.
 - Priorité des enseignants sur les étudiants pour les examens : s'applique-t-elle à une réservation étudiante déjà confirmée ?
