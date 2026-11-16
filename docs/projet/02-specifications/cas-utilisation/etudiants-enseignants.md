@@ -4,7 +4,7 @@ Ce document décrit ce que les étudiants et les enseignants font avec SPOT : co
 
 Il s'appuie sur la [collecte d'information](https://github.com/maximilianpw/spot/blob/8a3ce477f34f40deada5dd9e02487c794f0638ab/docs/projet/01-decouverte/collecte-information/synthese.md). Les règles et besoins viennent de cette collecte ; le détail des scénarios est une proposition de l'équipe, à valider en relecture.
 
-Les cas du responsable des salles et de l'accueil ne sont pas traités dans ce document.
+Les cas du responsable des salles et de l'accueil ne sont pas traités dans ce document ; ils seront ajoutés à partir de UC5.
 
 ## Acteurs
 
@@ -44,11 +44,11 @@ flowchart LR
 
 Les deux acteurs ont les mêmes cas d'utilisation. Ce qui les distingue, ce sont les règles appliquées pendant la réservation (voir [Règles par rôle](#règles-par-rôle)).
 
-La connexion n'est pas un cas d'utilisation à part : c'est une précondition des quatre cas. Ses routes seront définies dans le contrat d'API des comptes et rôles ([#20](https://github.com/maximilianpw/spot/issues/20)).
+La connexion n'est pas un cas d'utilisation à part : c'est une précondition des quatre cas. Ses routes seront définies dans le contrat d'API des comptes et rôles.
 
 ## Règles par rôle
 
-Ce tableau résume les règles de la synthèse utiles aux cas ci-dessous ; la référence sera le document des règles par rôle ([#23](https://github.com/maximilianpw/spot/issues/23)).
+Ce tableau résume les règles de la synthèse utiles aux cas ci-dessous ; la référence sera le document des règles par rôle.
 
 | Règle                  | Étudiant                                                                                                                        | Enseignant                                                                                                                      |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
@@ -174,7 +174,7 @@ Les motifs de refus sont ceux des variantes 4a à 4d de UC2.
 
 ## Questions ouvertes
 
-Ces points restent à trancher avec le client. Les trois premiers font partie des questions de [#70](https://github.com/maximilianpw/spot/issues/70) ; les suivants sont des questions de l'équipe, proposées pour [#70](https://github.com/maximilianpw/spot/issues/70). Les fiches seront mises à jour quand les réponses seront connues.
+Ces points restent à trancher avec le client. Les trois premiers font partie des questions de [#70](https://github.com/maximilianpw/spot/issues/70) ; les suivants sont des questions de l'équipe, à proposer au client. Les fiches seront mises à jour quand les réponses seront connues.
 
 - Durée maximale d'une réservation pour un enseignant.
 - Priorité des enseignants sur les étudiants pour les examens : s'applique-t-elle à une réservation étudiante déjà confirmée ?
