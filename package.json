@@ -7,28 +7,21 @@
   ],
   "type": "module",
   "scripts": {
-    "dev": "concurrently --kill-others --names frontend,backend \"npm:dev:frontend\" \"npm:dev:backend\"",
-    "dev:frontend": "npm run dev --workspace @spot/frontend",
-    "dev:backend": "npm run dev --workspace @spot/backend",
-    "build": "npm run build --workspaces",
-    "typecheck": "npm run typecheck --workspaces",
-    "format": "oxfmt .",
-    "format:check": "oxfmt --check .",
-    "lint": "oxlint --type-aware --type-check .",
-    "check": "npm run format:check && npm run lint",
-    "test": "vitest run",
-    "verify": "npm run typecheck && npm run check"
+    "dev": "vp run -r --parallel dev",
+    "dev:frontend": "vp run --filter @spot/frontend dev",
+    "dev:backend": "vp run --filter @spot/backend dev",
+    "build": "vp run -r build",
+    "verify": "vp run -r typegen && vp check"
   },
   "devDependencies": {
-    "@oxlint/plugins": "1.87.0",
+    "@cloudflare/oxlint-config": "^0.2.0",
     "@types/node": "^22",
-    "concurrently": "^10.0.5",
-    "oxfmt": "^0.72.0",
-    "oxlint": "1.87.0",
-    "oxlint-tsgolint": "^7.0.2003",
     "typescript": "^5.9.3",
-    "vite": "^8.3.8",
-    "vitest": "^5.0.3"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
+    "vite-plus": "1.9.0"
+  },
+  "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.0"
   },
   "devEngines": {
     "packageManager": {

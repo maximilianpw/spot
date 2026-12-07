@@ -26,22 +26,23 @@ Les équipes front-end et back-end définiront ensemble un contrat d'API commun 
 
 ## État du projet
 
-Le dépôt contient actuellement le socle technique : une interface React et une API Node.js avec une route de vérification de disponibilité (`/api/health`). Les fonctionnalités métier décrites ci-dessus restent à développer ; l'authentification et la base de données ne sont pas encore configurées.
+Le dépôt contient actuellement le socle technique : une interface React et une API NestJS avec une route d'accueil (`/api`) et une route de vérification de disponibilité (`/api/health`), ainsi qu'une page d'exemple (`/example`) qui montre comment ajouter une route. Les fonctionnalités métier décrites ci-dessus restent à développer ; l'authentification et la base de données ne sont pas encore configurées.
 
 ## Technologies
 
-- **Front-end :** React, React Router, TypeScript et Tailwind CSS.
-- **Back-end :** Node.js et TypeScript.
+- **Front-end :** React, React Router, TanStack Query, TypeScript, Tailwind CSS et shadcn/ui (Base UI).
+- **Back-end :** NestJS et TypeScript.
+- **Outillage :** Vite+ (Vite, Vitest, Oxlint, Oxfmt et le lanceur de tâches `vp`).
 - **Organisation :** un dépôt commun avec npm workspaces (`frontend/` et `backend/`).
-- **Tests et déploiement :** Vitest et Docker.
+- **Déploiement :** Docker.
 
 ## Lancer le projet
 
-Prérequis : **Node.js 24+** et **npm 11+**.
+Prérequis : le [CLI Vite+](https://viteplus.dev/guide/global-cli) (`vp`), qui installe la bonne version de Node.js et de npm.
 
 ```bash
-npm ci
-npm run dev
+vp install
+vp run dev
 ```
 
 - Interface : http://localhost:5173
@@ -50,9 +51,9 @@ npm run dev
 ## Vérifier le projet
 
 ```bash
-npm run verify
-npm test
-npm run build
+vp run verify
+vp test
+vp run build
 ```
 
 Les instructions détaillées de développement, de configuration et de déploiement sont disponibles dans [docs/development.md](docs/development.md).
